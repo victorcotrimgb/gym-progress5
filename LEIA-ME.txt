@@ -1,0 +1,1 @@
+Substitua no GitHub todos os arquivos antigos pelos arquivos deste ZIP. Use Exportar CSV para Excel; backup JSON é apenas para restaurar o app.
